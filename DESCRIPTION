@@ -1,0 +1,24 @@
+Package: SciComp
+Type: Package
+Title: Algorithms and Tools for a First Course in Scientific Computing
+Version: 0.0.1
+Date: 2027-01-19
+Authors@R: person("Mehdi", "Maadooliat", role = c("aut", "cre"),
+    email = "mehdi.maadooliat@marquette.edu")
+Description: Teaching implementations of the algorithms covered in MSSC 6000
+    (Scientific Computing) at Marquette University. The package grows during
+    the semester: every lecture adds a few documented and tested functions,
+    from brute force and dynamic programming to numerically stable formulas,
+    sparse computation, and a small neural network.
+License: GPL (>= 2)
+URL: https://github.com/mmadoliat/SciComp,
+    https://mmadoliat.github.io/scicomp-s27/
+BugReports: https://github.com/mmadoliat/SciComp/issues
+Encoding: UTF-8
+Depends:
+    R (>= 4.1)
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.0
